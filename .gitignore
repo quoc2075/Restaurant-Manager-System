@@ -1,0 +1,34 @@
+# Build
+build/
+target/
+out/
+*.class
+
+# Eclipse
+.settings/
+.metadata/
+*.launch
+*.pydevproject
+.externalToolBuilders/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+*.log
+*.tmp
+*.swp
+
+# Deploy
+Servers/
+*.war
+
+# Local config (uncomment if you externalize DB credentials)
+# src/util/DBConnection.local.java
